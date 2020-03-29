@@ -20,9 +20,9 @@
 * Displays reviews of other users of followed beers/breweries
 * Logged-in user can leave comments 
 
-**6. Profile **
+**6. Profile 
 * Index page of logged-in user
 * Can view own review feed, check-ins, followed breweries/beers, and friends list
 * Can add specific information such as description, favorite brewery, favorite beer, etc.
 
-**7. Production README **
+**7. Production README 
