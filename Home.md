@@ -3,5 +3,5 @@ Welcome to the LastCall wiki!
 
 # LastCall Design Documents
 
-* MVP List
+*[MVP List](https://github.com/Sarjil/LastCall/wiki/MVP)
 * Schema
