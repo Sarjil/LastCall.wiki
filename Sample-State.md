@@ -27,10 +27,10 @@
       users: {
         1: {
           id: 1,
-          username: "manbeerdude",
-          email: "ManBeerDude188@gmail.com"
+          username: "JaeSongz",
+          email: "iloveyoumore@gmail.com"
           checkIns: [1,3,7],
-          commentIds: [1]
+          commentIds: [3]
         },
         2: {
           id: 3,
@@ -98,7 +98,7 @@
         },
         3: {
           id: 3,
-          body: "The only thing worse than this beer is Coors Lite",
+          body: "White Claw taste better than this! ",
           checkinId: 3,
           authorId: 3
         }
