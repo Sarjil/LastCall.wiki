@@ -5,6 +5,6 @@ Welcome to the LastCall wiki! The place for fellow beer enthusiasts, where you c
 
 * [MVP List](https://github.com/Sarjil/LastCall/wiki/MVP)
 * [Schema](https://github.com/Sarjil/LastCall/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/Sarjil/LastCall/wiki/Sample-State)
 * Frontend Routes
 * Backend Routes 
