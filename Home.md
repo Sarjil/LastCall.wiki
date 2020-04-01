@@ -7,4 +7,4 @@ Welcome to the LastCall wiki! The place for fellow beer enthusiasts, where you c
 * [Schema](https://github.com/Sarjil/LastCall/wiki/Schema)
 * [Sample State](https://github.com/Sarjil/LastCall/wiki/Sample-State)
 * Frontend Routes
-* Backend Routes 
+* [Backend Routes](https://github.com/Sarjil/LastCall/wiki/Backend-Routes)
