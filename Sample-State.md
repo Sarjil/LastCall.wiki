@@ -29,14 +29,14 @@
           id: 1,
           username: "JaeSongz",
           email: "iloveyoumore@gmail.com"
-          checkIns: [1,3,7],
+          checkInIds: [1,3,7],
           commentIds: [3]
         },
         2: {
           id: 3,
           username: "beerlover369clap",
           email: "BeerLover369Clap@netscape.net"
-          checkIns: [2,4,5]
+          checkInIds: [2,4,5]
           commentIds: [2, 3]
         }
       },
