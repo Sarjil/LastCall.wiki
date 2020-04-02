@@ -11,7 +11,7 @@
 * ```GET /api/beers/``` - Show page for a all beers
 * ```GET /api/beers/id``` - Show page for a specific beer
 * ```POST /api/beers/id``` - Creates a new beer
-*```PATCH api/beers/id``` - Edits an existing beers information
+* ```PATCH api/beers/id``` - Edits an existing beers information
 
 **Breweries**
 * ```GET /api/breweries``` - Show page for all breweries
