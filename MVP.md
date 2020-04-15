@@ -7,12 +7,13 @@
 
 **3. Drinks CRUD** (2 Days 4/9/20)
 * Users can view beers and brewery pages
-* Users can create/update/delete beers to their profile
-* Users can view all their checkins on in the index page  
+* Users can create/update/ beers and breweries to the database
+ 
 
 **4. Checkins/Reviews** (2 Days 4/13/20)
 * A logged in user can check-in and leave reviews/likes
 * A logged out user cannot check-in or like, but can read reviews
+* Users can view all their checkins on in the index page 
 
 **5. Review Feed** (2 Days 4/15/20)
 * Displays reviews of all beers and checked-in breweries of the user
