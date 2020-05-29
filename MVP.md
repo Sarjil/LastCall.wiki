@@ -3,7 +3,7 @@
 **2. New account creation, login, and guest/demo login** (2 Days 4/7/20)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try out the site
-* User's cant use certain features without logging in (checkin beers, like posts)
+* User's cant use certain features without logging in (checkin beers)
 
 **3. Drinks CRUD** (2 Days 4/9/20)
 * Users can view beers and brewery pages
@@ -11,8 +11,8 @@
  
 
 **4. Checkins/Reviews** (2 Days 4/13/20)
-* A logged in user can check-in and leave reviews/likes
-* A logged out user cannot check-in or like, but can read reviews
+* A logged in user can check-in and leave reviews
+* A logged out user cannot check-in, but can read reviews
 * Users can view all their checkins on in the index page 
 
 **5. Review Feed** (2 Days 4/15/20)
