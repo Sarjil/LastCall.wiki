@@ -12,13 +12,11 @@
 
 **4. Checkins/Reviews** (2 Days 4/13/20)
 * A logged in user can check-in and leave reviews
-* A logged out user cannot check-in, but can read reviews
-* Users can view all their checkins on in the index page 
+* Users can view all checkins on in the index page 
 
 **5. Review Feed** (2 Days 4/15/20)
 * Displays reviews of all beers and checked-in breweries of the user
-* Displays reviews of all beers and checked-in breweries of followed users
-* Displays reviews of other users of followed beers/breweries
+* Displays reviews of other users 
 * Logged-in user can leave comments 
 
 **6. Profile** (2 Days 4/17/20)
